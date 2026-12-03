@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculator</title>
+  <meta name="description" content="A fast, keyboard-friendly calculator with brackets, powers, roots and history.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="stage">
+    <section class="device" aria-label="Calculator">
+      <div class="lcd">
+        <div class="lcd-history" id="preview" aria-hidden="true"></div>
+        <output class="lcd-main" id="display" aria-live="polite">0</output>
+      </div>
+
+      <div class="keys" id="keys">
+        <button data-key="sqrt" class="fn" aria-label="Square root">√</button>
+        <button data-key="^2" class="fn" aria-label="Square">x²</button>
+        <button data-key="π" class="fn" aria-label="Pi">π</button>
+        <button data-key="%" class="fn" aria-label="Percent">%</button>
+
+        <button data-key="clear" class="ctl">C</button>
+        <button data-key="back" class="ctl" aria-label="Delete last">⌫</button>
+        <button data-key="(" class="fn">(</button>
+        <button data-key=")" class="fn">)</button>
+
+        <button data-key="7">7</button>
+        <button data-key="8">8</button>
+        <button data-key="9">9</button>
+        <button data-key="÷" class="op" aria-label="Divide">÷</button>
+
+        <button data-key="4">4</button>
+        <button data-key="5">5</button>
+        <button data-key="6">6</button>
+        <button data-key="×" class="op" aria-label="Multiply">×</button>
+
+        <button data-key="1">1</button>
+        <button data-key="2">2</button>
+        <button data-key="3">3</button>
+        <button data-key="−" class="op" aria-label="Subtract">−</button>
+
+        <button data-key="0">0</button>
+        <button data-key=".">.</button>
+        <button data-key="equals" class="eq" aria-label="Equals">=</button>
+        <button data-key="+" class="op" aria-label="Add">+</button>
+      </div>
+    </section>
+
+    <aside class="tape" aria-label="History">
+      <header>
+        <h2>History</h2>
+        <button id="clear-history" class="link">Clear</button>
+      </header>
+      <ol id="history"></ol>
+      <p class="empty" id="empty">Finished calculations show up here. Tap one to reuse it.</p>
+    </aside>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
